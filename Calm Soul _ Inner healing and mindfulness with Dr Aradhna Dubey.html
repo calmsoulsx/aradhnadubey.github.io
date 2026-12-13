@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calm Soul | Inner healing and mindfulness with Dr Aradhna Dubey</title>
+<meta name="claude:search" content="A website for the Calm Soul YouTube channel by Dr Aradhna Dubey. Visitors can browse videos by topic, read her story, learn the basics of Ho’oponopono and mindfulness, and draft a message. Soft sage and lavender design.">
+<meta name="description" content="Calm Soul with Dr Aradhna Dubey: Ho’oponopono, mindfulness and inner healing practices to help you find calm within chaos.">
+<meta property="og:title" content="Calm Soul">
+<meta property="og:description" content="Find calm within chaos.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf5ea;--card:#fffdf8;--ink:#123f42;--sage:#c5d5bd;--lav:#d9d0ea;--btn:#155457;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#102425;--card:#183133;--ink:#eaf2ea;--sage:#2f4a3c;--lav:#3b3455;--btn:#bfe0d2;--on:#102425}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#102425;--card:#183133;--ink:#eaf2ea;--sage:#2f4a3c;--lav:#3b3455;--btn:#bfe0d2;--on:#102425}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,7vw,4.8rem)}h2{font-size:clamp(1.9rem,4vw,2.6rem)}h3{font-size:1.45rem}
+a{color:inherit}
+header,main,footer{max-width:68rem;margin:auto;padding:1.25rem}
+header,nav,.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+header{justify-content:space-between}
+.logo{font:600 1.7rem "Cormorant Garamond",serif;text-decoration:none}
+nav a{text-decoration:none;padding:.3rem .7rem;border-radius:2rem}
+nav a[aria-current]{background:var(--sage)}
+.btn{display:inline-block;background:var(--btn);color:var(--on);border:0;border-radius:2rem;padding:.7rem 1.4rem;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.chip{background:var(--card);color:var(--ink);border:1px solid var(--btn);border-radius:2rem;padding:.45rem 1rem;font:inherit;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--btn);color:var(--on)}
+:focus-visible{outline:3px solid #8a6fc4;outline-offset:3px}
+.page[hidden]{display:none}
+section{margin:0 0 4rem}
+.hero{display:grid;gap:2rem;align-items:center;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));padding-top:2rem}
+.ripple{width:min(100%,24rem);aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center;text-align:center;font:600 1.5rem/1.7 "Cormorant Garamond",serif;background:radial-gradient(circle,var(--card) 0 49%,var(--lav) 50% 62%,var(--card) 63% 64%,var(--sage) 65% 80%,transparent 81%),radial-gradient(circle,transparent 90%,var(--sage) 91% 92%,transparent 93%)}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.card{background:var(--card);border-radius:1.25rem;padding:1.25rem}
+.thumb{width:100%;aspect-ratio:16/9;border:0;border-radius:.9rem;background:var(--lav) center/cover;display:grid;place-items:center;margin-bottom:.8rem;color:var(--ink);cursor:pointer;font:600 1rem Figtree,sans-serif;text-decoration:none}
+.thumb span{background:var(--card);padding:.4rem 1rem;border-radius:2rem}
+.read{max-width:40rem}
+label{display:block;margin-bottom:1rem}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--btn);border-radius:.8rem;padding:.7rem}
+footer{border-top:1px solid var(--sage);font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#home">Calm Soul</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#videos">Videos</a><a href="#about">About</a><a href="#start">Start here</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="page" id="p-home">
+<section class="hero">
+<div><h1>Find calm within chaos</h1>
+<p>Ho’oponopono and mindfulness practices for inner healing and self-transformation, shared by Dr Aradhna Dubey.</p>
+<div class="row"><a class="btn" href="https://www.youtube.com/@Calm_SoulX?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a href="#start">New here? Start here</a></div></div>
+<div class="ripple"><div>I’m sorry<br>Please forgive me<br>Thank you<br>I love you</div></div>
+</section>
+<section><h2>Latest video</h2><div id="featured" class="read"></div></section>
+<section class="card"><h2>Welcome, dear soul</h2><p class="read">Whether you are facing health struggles, emotional pain, stress or money blocks, you are not alone. Take what helps, at your own pace.</p></section>
+</div>
+<div class="page" id="p-videos" hidden>
+<h1>Videos</h1>
+<div class="row" id="filters" role="group" aria-label="Filter by topic"></div>
+<p id="note" role="status"></p>
+<section class="grid" id="list"></section>
+</div>
+<div class="page" id="p-about" hidden>
+<section class="read"><h1>About Dr Aradhna</h1>
+<p>Dr Aradhna Dubey is a Ho’oponopono Practitioner and Mindfulness Facilitator.</p>
+<h2>How Calm Soul began</h2>
+<p>Medical challenges forced her to step away from her job. Her health, finances and relationships felt chaotic. In slowing down, she began to heal.</p>
+<p>Calm Soul is her way of giving back, by sharing the practices from her own experience.</p>
+<h2>Her approach</h2>
+<p>To help you find calm within chaos, clarity within confusion and healing within yourself.</p></section>
+</div>
+<div class="page" id="p-start" hidden>
+<section class="read"><h1>Start here</h1><p>You don’t need any experience. A few quiet minutes are enough.</p></section>
+<section class="grid">
+<div class="card"><h2>Ho’oponopono</h2><p>A Hawaiian practice of reconciliation and forgiveness. A widely used modern form repeats four phrases: I’m sorry, please forgive me, thank you, I love you.</p></div>
+<div class="card"><h2>Mindfulness</h2><p>Paying attention to the present moment with kindness, without judging what you notice.</p></div>
+<div class="card"><h2>A gentle first practice</h2><p>Sit comfortably. Notice three natural breaths. Say the four phrases slowly, to yourself. Stop whenever you like.</p></div>
+</section>
+</div>
+<div class="page" id="p-contact" hidden>
+<section class="read"><h1>Contact</h1>
+<p>Email: <span id="mail">[add email address]</span></p>
+<form id="form"><label>Your name<input name="n" required></label><label>Message<textarea name="m" rows="5" required></textarea></label><button class="btn">Open in email app</button><p id="status" role="status"></p></form>
+<p><a href="https://www.youtube.com/@Calm_SoulX" target="_blank" rel="noopener">YouTube</a>. Instagram: [add link]. Facebook: [add link].</p></section>
+</div>
+</main>
+<footer><p>Content is for general wellbeing and is not a substitute for medical, mental health or financial advice.</p></footer>
+<script>
+const EMAIL = "";  // add the channel's email here
+const DATA = /*DATA*/null;  // server.js fills this with the latest uploads
+const channel = "https://www.youtube.com/@Calm_SoulX";
+const topics = {"All":/./,"Ho’oponopono":/ho.{0,2}oponopono/i,"Mindfulness":/mindful|meditat|breath/i,"Healing":/heal/i,"Abundance":/abundan|money|wealth|prosper/i};
+const videos = DATA || [];
+function el(tag, cls, text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+function card(v){
+  const c=el("article","card"), t=el(v?"button":"a","thumb");
+  t.append(el("span","",v?"Play video":"Watch on YouTube"));
+  if(v){
+    t.style.backgroundImage=`url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)`;
+    t.setAttribute("aria-label","Play "+v.title);
+    t.onclick=()=>{const f=el("iframe","thumb");f.src=`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`;f.title=v.title;f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;t.replaceWith(f)};
+  }else{t.href=channel+"/videos";t.target="_blank";t.rel="noopener"}
+  c.append(t,el("h3","",v?v.title:"[Video title appears here]"));
+  return c;
+}
+document.getElementById("featured").append(card(videos[0]));
+const list=document.getElementById("list"), note=document.getElementById("note"), filters=document.getElementById("filters");
+function show(name){
+  [...filters.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===name));
+  const found=videos.filter(v=>topics[name].test(v.title+" "+v.text));
+  list.replaceChildren(...(videos.length?found:[null]).map(card));
+  note.textContent=!videos.length?"Latest uploads appear here when the site runs on its server.":found.length?"":"No recent videos on this topic. Try All.";
+}
+Object.keys(topics).forEach(n=>{const b=el("button","chip",n);b.onclick=()=>show(n);filters.append(b)});
+show("All");
+function route(){
+  const id=location.hash.slice(1), page=document.getElementById("p-"+id)?id:"home";
+  document.querySelectorAll(".page").forEach(p=>p.hidden=p.id!=="p-"+page);
+  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+page?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+if(EMAIL)document.getElementById("mail").textContent=EMAIL;
+document.getElementById("form").onsubmit=e=>{
+  e.preventDefault();
+  const f=e.target, s=document.getElementById("status");
+  if(!EMAIL){s.textContent="Messages can’t be sent yet because the email address hasn’t been added.";return}
+  location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Message from "+f.n.value)}&body=${encodeURIComponent(f.m.value)}`;
+};
+</script>
+</body>
+</html>
